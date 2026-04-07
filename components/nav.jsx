@@ -10,6 +10,7 @@ const navItems = [
   { to: '/media',      label: 'Media',      icon: '🖼️' },
   { to: '/middleware', label: 'Middleware',  icon: '⚙️' },
   { to: '/questions',  label: 'Questions',  icon: '🎯', divider: true },
+  { to: '/lastminute', label: 'Last Minute', icon: '🚀' },
 ];
 
 function Nav() {

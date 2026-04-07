@@ -8,6 +8,7 @@ import FormSubmissionArticle from '../components/formArticle';
 import MediaHandlingArticle from '../components/mediaHandling';
 import ExpressMiddlewareArticle from '../components/middlewareArticle';
 import QuestionsPage from '../components/questionsPage';
+import LastMinutePrepArticle from '../components/lastMinutePrepArticle';
 
 /*
  BrowserRouter — stores current location, keeps UI in sync with URL.
@@ -30,7 +31,8 @@ function App() {
             <Route path="/form"      element={<FormSubmissionArticle />} />
             <Route path="/media"     element={<MediaHandlingArticle />} />
             <Route path="/middleware" element={<ExpressMiddlewareArticle />} />
-            <Route path="/questions" element={<QuestionsPage />} />
+            <Route path="/questions"   element={<QuestionsPage />} />
+            <Route path="/lastminute" element={<LastMinutePrepArticle />} />
           </Routes>
         </main>
       </div>
