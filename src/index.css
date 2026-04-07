@@ -656,42 +656,64 @@ ul li, ol li {
   animation: fadeInUp 0.4s ease both;
 }
 
+/* --- UI Elements for Mobile Nav --- */
+.mobile-header {
+  display: none;
+}
+.sidebar-overlay {
+  display: none;
+}
+
 /* --- Responsive --- */
 @media (max-width: 768px) {
-  .sidebar {
-    width: 100%;
-    min-height: auto;
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border);
     position: sticky;
     top: 0;
-    flex-direction: row;
-    align-items: center;
+    z-index: 99;
+  }
+
+  .mobile-header .sidebar-brand {
     padding: 0;
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-    overflow-x: auto;
-    overflow-y: hidden;
+    border: none;
+  }
+
+  .hamburger {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform var(--transition);
+    z-index: 101;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
     z-index: 100;
   }
-
-  .sidebar-brand {
-    padding: 12px 16px;
-    border-bottom: none;
-    border-right: 1px solid var(--border);
-    flex-shrink: 0;
-  }
-
-  .sidebar-brand-sub { display: none; }
-  .sidebar-section-label { display: none; }
-  .sidebar-footer { display: none; }
-
-  .nav-links {
-    flex-direction: row;
-    padding: 8px 10px;
-    gap: 4px;
-    overflow-x: auto;
-  }
-
-  .nav-link { white-space: nowrap; flex-shrink: 0; }
 
   .main-content { margin-left: 0; }
   .article { padding: 32px 20px 60px; }
