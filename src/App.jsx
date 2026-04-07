@@ -4,6 +4,7 @@ import Nav from '../components/nav';
 import ReactPropsArticle from '../components/propsArticle';
 import ReactRoutingArticle from '../components/routingArticle';
 import ReactHooksArticle from '../components/hooksArticle';
+import RenderingListsArticle from '../components/renderingListsArticle';
 import FormSubmissionArticle from '../components/formArticle';
 import MediaHandlingArticle from '../components/mediaHandling';
 import ExpressMiddlewareArticle from '../components/middlewareArticle';
@@ -28,6 +29,7 @@ function App() {
             <Route path="/props"     element={<ReactPropsArticle />} />
             <Route path="/routing"   element={<ReactRoutingArticle />} />
             <Route path="/hooks"     element={<ReactHooksArticle />} />
+            <Route path="/lists"     element={<RenderingListsArticle />} />
             <Route path="/form"      element={<FormSubmissionArticle />} />
             <Route path="/media"     element={<MediaHandlingArticle />} />
             <Route path="/middleware" element={<ExpressMiddlewareArticle />} />

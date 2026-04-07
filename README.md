@@ -71,4 +71,3 @@ The UI is built using a custom minimal component library defined in `components/
 * `<Summary>`: Bulleted recap section at the end of every topic article.
 
 ---
-*Good luck with your exam!*

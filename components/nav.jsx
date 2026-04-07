@@ -6,6 +6,7 @@ const navItems = [
   { to: '/props',      label: 'Props',      icon: '📦' },
   { to: '/routing',    label: 'Routing',    icon: '🔀' },
   { to: '/hooks',      label: 'Hooks',      icon: '🪝' },
+  { to: '/lists',      label: 'Lists',      icon: '📋' },
   { to: '/form',       label: 'Forms',      icon: '📝' },
   { to: '/media',      label: 'Media',      icon: '🖼️' },
   { to: '/middleware', label: 'Middleware',  icon: '⚙️' },
